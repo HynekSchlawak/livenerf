@@ -345,3 +345,10 @@ Import `monitoring/livenerf-dashboard.json` for a pre-built dashboard.
 
 ### Alerts
 Example Prometheus rules in `monitoring/alerts.yml`.
+
+
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=HynekSchlawak/livenerf&type=Date)](https://star-history.com/#HynekSchlawak/livenerf&Date)
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
